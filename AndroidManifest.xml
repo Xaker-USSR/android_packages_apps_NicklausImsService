@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.nicklaus.ims">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application android:label="Nicklaus IMS">
+        <service android:name=".NicklausImsService"
+            android:permission="android.permission.BIND_IMS_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.telephony.ims.ImsService" />
+            </intent-filter>
+            <meta-data android:name="android.telephony.ims.MMTEL_FEATURE" android:value="true" />
+        </service>
+    </application>
+</manifest>
